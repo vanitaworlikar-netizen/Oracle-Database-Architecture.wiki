@@ -111,3 +111,18 @@ When the database starts, several background processes are automatically initiat
   * Signals DBWn: Tells the Database Writer (DBWn) which dirty blocks need to be written to disk.
 
   * Reduces Recovery Time: Ensures that, in case of a crash, the database only needs to recover changes made after the last checkpoint.
+
+***
+
+
+* Incremental Checkpoint
+
+  * Writes only the dirty blocks that have changed since the last checkpoint.
+
+  * Reduces I/O and improves performance in large databases.
+
+* Full Checkpoint
+
+  * Writes all dirty blocks in the buffer cache to disk, regardless of change time.
+
+  * Ensures maximum consistency but can be resource-intensive.
