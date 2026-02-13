@@ -10,5 +10,7 @@
 3️⃣ Physical Part – Database Files (Storage)
 
 * System Global Area (SGA)
+
 The System Global Area (SGA) is the shared memory (RAM) allocated when the Oracle database instance starts.
+
 It stores the logical part of the database and is used by all connected users to improve performance.
