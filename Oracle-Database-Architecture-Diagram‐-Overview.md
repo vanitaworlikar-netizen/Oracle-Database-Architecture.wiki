@@ -85,3 +85,10 @@ Resources, such as RAM and processor availability, are needed to execute a query
 * The server process reads the block from the cache to generate the query result.
 
 * Finally, the result is returned to the user.
+
+5. Background Processes: 
+
+When the database starts, several background processes are automatically initiated. These processes manage and maintain the overall functioning of the database. Some of the key background processes are:
+ 
+<img width="702" height="124" alt="image" src="https://github.com/user-attachments/assets/f947f62c-63f4-45fa-80d4-8ccfe110f082" />
+
