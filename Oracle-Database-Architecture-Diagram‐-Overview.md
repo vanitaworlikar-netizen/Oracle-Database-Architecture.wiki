@@ -47,3 +47,8 @@ The SGA contains several components such as:
 * Stores parsed SQL statements
 * Stores execution plans
 * Helps in SQL reuse 
+
+2️⃣ Data Dictionary Cache 
+
+* Stores metadata information
+
