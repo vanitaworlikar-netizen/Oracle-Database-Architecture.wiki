@@ -51,4 +51,5 @@ The SGA contains several components such as:
 2️⃣ Data Dictionary Cache 
 
 * Stores metadata information
+* Example: table names, column names, user privileges
 
