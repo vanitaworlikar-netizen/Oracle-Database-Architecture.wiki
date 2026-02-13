@@ -219,3 +219,5 @@ ROLLBACK Process:
  * All locks held by the transaction are released.
 
  * After rollback, it is as if the transaction never happened.
+
+<img width="959" height="325" alt="image" src="https://github.com/user-attachments/assets/6044aff4-84c8-4275-a79f-ff18c3a25098" />
