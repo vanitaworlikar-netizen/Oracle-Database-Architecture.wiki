@@ -69,3 +69,7 @@ The SGA contains several components such as:
 
 Think of it like planning a trip: multiple routes considered, best route selected based on time, cost, and resources.
 
+***
+Resources, such as RAM and processor availability, are needed to execute a query. The server process considers these resources and chooses the optimum execution plan. Once the plan is determined, the server process accesses the data files in their physical storage location to retrieve the required data.
+
+
