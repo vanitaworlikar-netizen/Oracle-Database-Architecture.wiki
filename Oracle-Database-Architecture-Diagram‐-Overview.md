@@ -53,3 +53,19 @@ The SGA contains several components such as:
 * Stores metadata information
 * Example: table names, column names, user privileges
 
+3️⃣ Optimizer
+
+* After syntax and dictionary checks, Optimizer selects the best execution plan.
+
+* Generates multiple plans and evaluates cost of each plan.
+
+* Chooses the plan with:
+
+  * Lowest resource usage
+
+  * Minimum time
+
+  * Fastest execution
+
+Think of it like planning a trip: multiple routes considered, best route selected based on time, cost, and resources.
+
