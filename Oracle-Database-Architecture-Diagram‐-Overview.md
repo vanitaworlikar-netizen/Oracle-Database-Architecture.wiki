@@ -130,7 +130,7 @@ When the database starts, several background processes are automatically initiat
 * LGWR (Log Writer): This background process is responsible for writing redo log entries from the redo log buffer to the redo log files on disk.
 
 ***
-The writing occurs in the following four scenarios:
+6. The writing occurs in the following four scenarios:
 
   * Every 3 seconds – periodic writing to keep redo logs up to date.
 
@@ -141,5 +141,10 @@ The writing occurs in the following four scenarios:
   * When 1 MB of redo log data is accumulated – triggers a write to maintain efficient log management.
 
 <img width="500" height="269" alt="image" src="https://github.com/user-attachments/assets/b12d0314-3281-4105-9a77-8d808676e4b7" />
+
+7. Physical Part: This is where the actual data is stored in the database. The physical storage is divided into three main components:
+
+<img width="704" height="114" alt="image" src="https://github.com/user-attachments/assets/d1fabd34-6864-48bd-b8f8-214fc43792f6" />
+
 
 
