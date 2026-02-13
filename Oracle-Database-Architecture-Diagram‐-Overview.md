@@ -72,4 +72,16 @@ Think of it like planning a trip: multiple routes considered, best route selecte
 ***
 Resources, such as RAM and processor availability, are needed to execute a query. The server process considers these resources and chooses the optimum execution plan. Once the plan is determined, the server process accesses the data files in their physical storage location to retrieve the required data.
 
+4. Database Buffer Cache:
 
+* The server process receives a user query.
+
+* It fetches the required data block from the data files.
+
+* The data block is placed into the Database Buffer Cache.
+
+* At this point, the block is called a clean block (it hasn’t been modified yet).
+
+* The server process reads the block from the cache to generate the query result.
+
+* Finally, the result is returned to the user.
