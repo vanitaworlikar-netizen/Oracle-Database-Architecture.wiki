@@ -194,5 +194,28 @@ A database instance consists of the System Global Area (SGA) and the background 
 
 <img width="405" height="252" alt="image" src="https://github.com/user-attachments/assets/798af1ef-0882-46fa-909a-48c5a0292bb4" />
 
+11. The process of COMMIT and ROLLBACK
 
+COMMIT Process:
 
+ * When a user issues a COMMIT, it signals that the current transaction is complete and all changes should be made permanent.
+
+ * The server process ensures that all changes are written to the redo log files by LGWR.
+
+ * The modified data blocks in the Database Buffer Cache (dirty blocks) will eventually be written to the data files by DBWn.
+
+ * After commit, all row-level locks held by the transaction are released.
+
+ * Once committed, the changes cannot be undone by the user.
+
+ROLLBACK Process:
+
+ * When a user issues a ROLLBACK, it signals that the current transaction should be undone.
+
+ * The server process reads the redo log or undo segments to revert all changes made by the transaction.
+
+ * The data in the buffer cache is restored to its previous state.
+
+ * All locks held by the transaction are released.
+
+ * After rollback, it is as if the transaction never happened.
