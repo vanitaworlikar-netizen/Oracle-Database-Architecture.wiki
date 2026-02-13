@@ -183,3 +183,16 @@ Types of Data Block:
 * Dirty Block
 
 <img width="364" height="263" alt="image" src="https://github.com/user-attachments/assets/16ae1c4f-4317-418b-8a7b-6da2c542451b" />
+
+10. Execution Process of DQL Queries
+
+ * User Connects to the Database Instance
+
+ * When a user connects to the database, they connect to the database instance.
+
+A database instance consists of the System Global Area (SGA) and the background processes that manage and maintain the database.
+
+<img width="405" height="252" alt="image" src="https://github.com/user-attachments/assets/798af1ef-0882-46fa-909a-48c5a0292bb4" />
+
+
+
