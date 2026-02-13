@@ -98,8 +98,8 @@ When the database starts, several background processes are automatically initiat
 
 * DBWn(Database Writer): This background process is responsible for writing modified data from the buffer cache to the data files on disk. Its main tasks are:
 
- * Writes Dirty Blocks: Saves data blocks that have been changed from the buffer cache to the data files.
+  * Writes Dirty Blocks: Saves data blocks that have been changed from the buffer cache to the data files.
 
- * Improves Performance: Helps free up space in the buffer cache for new queries.
+  * Improves Performance: Helps free up space in the buffer cache for new queries.
 
- * Handles Multiple Writers: In large databases, there can be multiple DBWn processe to improve efficiency.
+  * Handles Multiple Writers: In large databases, there can be multiple DBWn processe to improve efficiency.
