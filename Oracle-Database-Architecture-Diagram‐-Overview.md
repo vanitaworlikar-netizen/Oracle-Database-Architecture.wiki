@@ -148,5 +148,36 @@ When the database starts, several background processes are automatically initiat
 
 <img width="704" height="114" alt="image" src="https://github.com/user-attachments/assets/d1fabd34-6864-48bd-b8f8-214fc43792f6" />
 
+Data File
 
+* A data file stores all the database data, including tables and views, in the form of data blocks.
 
+* The Oracle data block size can be 2 KB, 4 KB, 8 KB, 16 KB, or 32 KB, with 8 KB being the industry standard default.
+
+* When a user query is executed, the server process locates the data block containing the required data, copies it, and moves it to the Database Buffer Cache in the System Global Area (SGA) for processing.
+
+Data Block
+
+* A data block is the smallest unit of storage in a database and does not correspond to a full table.
+
+* Data in a table is not stored sequentially as we see it on the screen; instead, values are stored wherever space is available.
+
+Name Id
+Cobb 10
+Din  12
+
+* In physical storage, values like Cobb and 12 might be stored randomly in different blocks, with pointers connecting them.
+
+* A single data block can contain data from multiple tables, and a table’s rows can be spread across multiple blocks, connected by addresses
+
+***
+
+Types of Data Block:
+
+* Clean Block
+
+* Clear Block or New Block
+
+* Pinned Block
+
+* Dirty Block
