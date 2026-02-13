@@ -103,3 +103,11 @@ When the database starts, several background processes are automatically initiat
   * Improves Performance: Helps free up space in the buffer cache for new queries.
 
   * Handles Multiple Writers: In large databases, there can be multiple DBWn processe to improve efficiency.
+
+* CKPT (Checkpoint): This background process helps synchronize the database and ensure data consistency. 
+
+  * Updates Data File Headers: Marks in the data files which changes from the buffer cache have been written to disk.
+
+  * Signals DBWn: Tells the Database Writer (DBWn) which dirty blocks need to be written to disk.
+
+  * Reduces Recovery Time: Ensures that, in case of a crash, the database only needs to recover changes made after the last checkpoint.
