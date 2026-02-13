@@ -36,7 +36,14 @@ The SGA contains several components such as:
 
 * Java Pool
 
-Share Pool:
+🔹 Share Pool:
 ***
 <img width="576" height="129" alt="image" src="https://github.com/user-attachments/assets/1eb7c537-1eca-4160-b1e5-9d3bbcfc5be5" />
 
+🔹 Components of Shared Pool:
+***
+1️⃣ Library Cache
+
+* Stores parsed SQL statements
+* Stores execution plans
+* Helps in SQL reuse 
