@@ -92,3 +92,14 @@ When the database starts, several background processes are automatically initiat
  
 <img width="702" height="124" alt="image" src="https://github.com/user-attachments/assets/f947f62c-63f4-45fa-80d4-8ccfe110f082" />
 
+* SMON(System Monitor): This background process performs system-level recovery and maintenance tasks.
+
+* PMON(Process Monitor): This background process is responsible for monitoring and cleaning up after user processes
+
+* DBWn(Database Writer): This background process is responsible for writing modified data from the buffer cache to the data files on disk. Its main tasks are:
+
+ * Writes Dirty Blocks: Saves data blocks that have been changed from the buffer cache to the data files.
+
+ * Improves Performance: Helps free up space in the buffer cache for new queries.
+
+ * Handles Multiple Writers: In large databases, there can be multiple DBWn processe to improve efficiency.
