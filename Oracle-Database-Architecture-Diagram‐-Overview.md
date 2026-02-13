@@ -35,5 +35,9 @@ The SGA contains several components such as:
 * Large Pool 
 
 * Java Pool
+
+Share Pool
+***
+
 <img width="576" height="129" alt="image" src="https://github.com/user-attachments/assets/1eb7c537-1eca-4160-b1e5-9d3bbcfc5be5" />
 
