@@ -126,3 +126,20 @@ When the database starts, several background processes are automatically initiat
   * Writes all dirty blocks in the buffer cache to disk, regardless of change time.
 
   * Ensures maximum consistency but can be resource-intensive.
+
+* LGWR (Log Writer): This background process is responsible for writing redo log entries from the redo log buffer to the redo log files on disk.
+
+***
+The writing occurs in the following four scenarios:
+
+  * Every 3 seconds – periodic writing to keep redo logs up to date.
+
+  * When one-third of the Redo Log Buffer Cache is full – 
+
+  * When a transaction commits – ensures all committed changes are saved to disk.
+
+  * When 1 MB of redo log data is accumulated – triggers a write to maintain efficient log management.
+
+<img width="500" height="269" alt="image" src="https://github.com/user-attachments/assets/b12d0314-3281-4105-9a77-8d808676e4b7" />
+
+
