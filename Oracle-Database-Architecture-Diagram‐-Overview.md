@@ -226,3 +226,12 @@ ROLLBACK Process:
 
 <img width="724" height="215" alt="image" src="https://github.com/user-attachments/assets/0ed18ecf-b155-47d8-b467-ba9b6b75a046" />
 
+13. What is cache HIT?
+
+When required data block is already present in Buffer cache it is called cache Hit.
+(e.g - you are studying, Book is already on your table, so you don't need to go to cupboard. This is cache Hit)
+
+14. what is cache Miss ?
+
+When required data block is not present in Buffer cache it is called cache Miss.
+(e.g - you need a book, but book is not on table. you must go to cupboard. This is cache Miss)
