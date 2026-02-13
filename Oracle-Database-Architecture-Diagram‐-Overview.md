@@ -14,3 +14,24 @@
 The System Global Area (SGA) is the shared memory (RAM) allocated when the Oracle database instance starts.
 
 It stores the logical part of the database and is used by all connected users to improve performance.
+When the database starts:
+
+When the database starts:
+
+* The SGA is created in RAM
+
+* Background processes are started
+
+* The database becomes ready to accept connections
+
+The SGA contains several components such as:
+
+* Shared Pool
+
+* Database Buffer Cache
+
+* Redo Log Buffer
+
+* Large Pool 
+
+* Java Pool
