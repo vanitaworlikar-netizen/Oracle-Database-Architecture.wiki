@@ -80,7 +80,7 @@ Resources, such as RAM and processor availability, are needed to execute a query
 
 * The data block is placed into the Database Buffer Cache.
 
-* At this point, the block is called a clean block (it hasn’t been modified yet).
+* At this point, the block is called a clean block.
 
 * The server process reads the block from the cache to generate the query result.
 
