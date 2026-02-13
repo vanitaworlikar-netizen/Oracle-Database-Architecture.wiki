@@ -181,3 +181,5 @@ Types of Data Block:
 * Pinned Block
 
 * Dirty Block
+
+<img width="364" height="263" alt="image" src="https://github.com/user-attachments/assets/16ae1c4f-4317-418b-8a7b-6da2c542451b" />
