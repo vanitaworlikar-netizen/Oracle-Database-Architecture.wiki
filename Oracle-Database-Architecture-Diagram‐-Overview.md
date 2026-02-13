@@ -221,3 +221,7 @@ ROLLBACK Process:
  * After rollback, it is as if the transaction never happened.
 
 <img width="959" height="325" alt="image" src="https://github.com/user-attachments/assets/6044aff4-84c8-4275-a79f-ff18c3a25098" />
+
+11. When the database starts, the RAM is divided into different areas as part of the database architecture: the System Global Area (SGA), which stores data and control information; the Database Buffer Cache, which holds copies of data blocks from the data files; and the Redo Log Buffer, which stores redo entries that record all changes made to the database to ensure recoverability.
+
+<img width="724" height="215" alt="image" src="https://github.com/user-attachments/assets/0ed18ecf-b155-47d8-b467-ba9b6b75a046" />
